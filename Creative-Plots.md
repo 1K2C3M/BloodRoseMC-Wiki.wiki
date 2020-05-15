@@ -9,4 +9,4 @@ _Every player has access to the following commands that'll be listed below. Not 
 ## Teleport Commands Related to Plots
 **/plot home** - Teleport to the home set at your plot
 
-**/plot visit <username>** - Teleport to the home of other peoples plot
+**/plot visit {username}** - Teleport to the home of other peoples plot
