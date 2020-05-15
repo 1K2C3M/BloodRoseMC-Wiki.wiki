@@ -11,6 +11,7 @@
 * [Special Selection Commands](https://github.com/1K2C3M/TryphaPlex-Wiki/wiki/Creative-Plots#special-selection-commands)
 * [Region Commands](https://github.com/1K2C3M/TryphaPlex-Wiki/wiki/Creative-Plots#region-commands)
 
-**[Event Commands](https://github.com/1K2C3M/TryphaPlex-Wiki/wiki/Creative-Plots#event-commands)**
+**[Events](https://github.com/1K2C3M/TryphaPlex-Wiki/wiki/Creative-Plots#events)**
+* [Event Commands](https://github.com/1K2C3M/TryphaPlex-Wiki/wiki/Creative-Plots#event-commands)
 
 # [Towny](https://github.com/1K2C3M/TryphaPlex-Wiki/wiki/Towny)
