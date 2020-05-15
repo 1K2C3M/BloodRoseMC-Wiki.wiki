@@ -25,12 +25,13 @@ _Every player has access to the following commands that'll be listed below relat
 
 **Fly {true|false}** - Either enable or disable flying on your plot despite the gamemode a player is in
 
-## Other Plot Commands
-**/plot alias {set|remove} {name}** - Either remove or set the plot name
-
+## Set Plot Commands
 **/plot set home** - Set the location of which /plot home is at your current location on your plot
 
-****
+**/plot set biome {biome name}** - Set the biome of your plot
+
+## Other Plot Commands
+**/plot alias {set|remove} {name}** - Either remove or set the plot name
 
 # World Edit Commands
 _Every player has access to the following commands that'll be listed below related to World Edit. Not only that, but a description of what each command does will be provided._
