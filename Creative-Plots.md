@@ -124,3 +124,15 @@ _TryphaPlex provides players with a unique system known as Events! Players are a
 **/event remove {event name}** - Remove an event that is yours
 
 **/event desc set/remove {event name} {description}** - Set a description to give players more information on what your event is about
+
+**/event list** - List all the currently running events on the server
+
+**/event icon {set|remove} {event name}** - Either set your event icon to the item in your hand or remove the icon currently set for your event
+
+**/event category {event name} {category name}** - Set your event to a specific category ( All categories are found in /event )
+
+**/event lock {event name}** - Disable people from being able to teleport to your event
+
+**/event reset {event name}** - Change the location at which players are teleported to when going to your event
+
+**/event rename {event name} {new event name}** - Change the name of your event
