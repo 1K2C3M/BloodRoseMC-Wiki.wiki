@@ -5,4 +5,4 @@
 * [Teleport Commands Related to Plots](https://github.com/1K2C3M/TryphaPlex-Wiki/wiki/Creative-Plots#teleport-commands-related-to-plots)
 * [Plot Flag Commands](https://github.com/1K2C3M/TryphaPlex-Wiki/wiki/Creative-Plots#plot-flag-commands)
 
-World Edit
+**[World Edit Commands](https://github.com/1K2C3M/TryphaPlex-Wiki/wiki/Creative-Plots#world-edit-commands)**
