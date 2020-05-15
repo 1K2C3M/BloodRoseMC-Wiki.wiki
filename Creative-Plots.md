@@ -122,3 +122,5 @@ _TryphaPlex provides players with a unique system known as Events! Players are a
 **/event set {event name}** - Create an event at the location you're standing
 
 **/event remove {event name}** - Remove an event that is yours
+
+**/event desc set/remove {event name} {description}** - Set a description to give players more information on what your event is about
