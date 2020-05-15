@@ -1,3 +1,3 @@
 # Creative Plots
-### General Plot Commands
-### World Edit
+General Plot Commands
+World Edit
