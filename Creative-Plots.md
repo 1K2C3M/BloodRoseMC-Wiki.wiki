@@ -114,3 +114,11 @@ _TryphaPlex provides players with a unique system known as Events! Players are a
 ## Event Commands
 
 **/event help** - Get a list of event commands in game
+
+**/event** - Open the in game GUI for events
+
+**/event {event name}** - Teleport to an event made by a player
+
+**/event set {event name}** - Create an event at the location you're standing
+
+**/event remove {event name}** - Remove an event that is yours
