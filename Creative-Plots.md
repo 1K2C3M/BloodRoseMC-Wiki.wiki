@@ -93,3 +93,13 @@ _Every player has access to the following commands that'll be listed below relat
 **//outset {amount}** - Increase a region made in all directions by a certain amount of blocks
 
 **//inset {amount}** - Decrease a redion made in all directions by a certain amount of blocks
+
+**//size** - Get information about your selection
+
+**//count {block name}** - Get the amount of a certain block in a region made
+
+**//distr** - Get the distribution of blocks in a selection you've made
+
+**//sel | //desel** - Select or deselect a region
+
+**//expand {vert|amount} {reverse amount} {direction}** - Expand a region depending on the arguments. _Amount_ is the amount of blocks to expand the selection by. _Vert_ is when you expand the region in a vertical column. _Reverse amount_ is expanding the region a certain amount of blocks in the other direction with _direction_ being the direction you'd like to expand your region
