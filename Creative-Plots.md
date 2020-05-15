@@ -18,6 +18,10 @@ _Every player has access to the following commands that'll be listed below relat
 
 **/plot flag remove {flag} {values}** - Remove a certain flag on your plot
 
+### Plot Flags Available For Use ( Use /plot flag set before each flag )
+**Greeting** - Add a message that is sent to players upon entering your plot
+
+**Farewell** - Add a message that is sent to players upon leaving your plot
 
 # World Edit Commands
 _Every player has access to the following commands that'll be listed below related to World Edit. Not only that, but a description of what each command does will be provided._
