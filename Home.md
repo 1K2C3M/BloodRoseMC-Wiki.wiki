@@ -1,2 +1,3 @@
 
 # TryphaPlex Wiki
+## Joining TryphaPlex
