@@ -23,7 +23,7 @@ _Every player has access to the following commands that'll be listed below relat
 
 **Farewell {message}** - Add a message that is sent to players upon leaving your plot
 
-**Fly {true|false}** - Either enable or disable flying on your plot despite gamemode a player is in
+**Fly {true|false}** - Either enable or disable flying on your plot despite the gamemode a player is in
 
 # World Edit Commands
 _Every player has access to the following commands that'll be listed below related to World Edit. Not only that, but a description of what each command does will be provided._
