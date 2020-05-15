@@ -108,7 +108,7 @@ _Every player has access to the following commands that'll be listed below relat
 
 ## Region Commands
 
-# Event Related Commands
+# Events
 _TryphaPlex provides players with a unique system known as Events! Players are allowed to set event warps at their plot for other players to teleport to. So no more having to say in chat to TP to you for a specific thing!_
 
 ## Event Commands
