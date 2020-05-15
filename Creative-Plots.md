@@ -5,3 +5,8 @@ _Every player has access to the following commands that'll be listed below. Not 
 **/plot claim** - Claim the plot that you're currently on
 
 **/plot auto** - Claim an available plot automatically
+
+## Teleport Commands Related to Plots
+**/plot home** - Teleport to the home set at your plot
+
+**/plot visit <username>** - Teleport to the home of other peoples plot
