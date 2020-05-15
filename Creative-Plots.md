@@ -18,6 +18,10 @@ _Every player has access to the following commands that'll be listed below relat
 
 **/plot remove {username}** - Remove a player from the three categories such as added, trusted, or denied
 
+**/plot merge** - Merge the plot you're on with another plot you're looking at ( Must be both of your plots )
+
+**/plot unlink** - Unlink plots that you have merged 
+
 ## Plot Flag Commands
 **/plot flag list** - List all of the flags set on your plot
 
