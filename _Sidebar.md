@@ -1,5 +1,5 @@
 # [Creative Plots](https://github.com/1K2C3M/TryphaPlex-Wiki/wiki/Creative-Plots)
 
-General Plot Commands
+[General Plot Commands](https://github.com/1K2C3M/TryphaPlex-Wiki/wiki/Creative-Plots#general-plot-commands)
 
 World Edit
