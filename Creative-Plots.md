@@ -107,3 +107,5 @@ _Every player has access to the following commands that'll be listed below relat
 **//expand {vert|amount} {reverse amount} {direction}** - Expand a region depending on the arguments. _Amount_ is the amount of blocks to expand the selection by. _Vert_ is when you expand the region in a vertical column. _Reverse amount_ is expanding the region a certain amount of blocks in the other direction with _direction_ being the direction you'd like to expand your region
 
 ## Region Commands
+
+# Event Commands
