@@ -12,6 +12,10 @@ _Every player has access to the following commands that'll be listed below relat
 **/plot visit {username}** - Teleport to the home of other peoples plot
 
 ## Plot Flag Commands
+**/plot flag list** - List all of the flags set on your plot
+**/plot flag info {flag}** - Give information on what a certain flag does
+**/plot flag remove {flag} {values}** - Remove a certain flag on your plot
+
 
 # World Edit Commands
 _Every player has access to the following commands that'll be listed below related to World Edit. Not only that, but a description of what each command does will be provided._
