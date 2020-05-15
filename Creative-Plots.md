@@ -44,6 +44,8 @@ _Every player has access to the following commands that'll be listed below relat
 
 **Fly {true|false}** - Either enable or disable flying on your plot despite the gamemode a player is in
 
+**Time {tick number}** - Set the time on your plot that'll push through to other players on your plot as well
+
 ## Set Plot Commands
 **/plot set home** - Set the location of which /plot home is at your current location on your plot
 
