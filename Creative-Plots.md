@@ -13,3 +13,5 @@ _Every player has access to the following commands that'll be listed below. Not 
 
 ## Plot Flag Commands
 
+# World Edit Commands
+
