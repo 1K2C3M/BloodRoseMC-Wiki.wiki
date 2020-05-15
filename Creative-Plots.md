@@ -62,4 +62,4 @@ _Every player has access to the following commands that'll be listed below relat
 _Every player has access to the following commands that'll be listed below related to World Edit. Not only that, but a description of what each command does will be provided._
 
 ## Basic World Edit Commands
-**//wand** - Obtain a wooden axe that can be used to set position 1 ( left click ) and position 2 ( right click )
+**//wand** - Obtain an wooden axe used to set position 1 ( left click ) and position 2 ( right click )
