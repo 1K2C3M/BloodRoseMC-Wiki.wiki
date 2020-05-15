@@ -62,6 +62,8 @@ _Every player has access to the following commands that'll be listed below relat
 _Every player has access to the following commands that'll be listed below related to World Edit. Not only that, but a description of what each command does will be provided. Voting isn't required to use World Edit on the server!_
 
 ## Basic World Edit Commands
+**//help** - View all World Edit commands
+
 **//wand** - Obtain a wooden axe used to set position 1 ( left click ) and position 2 ( right click )
 
 **//pos1** - Set position 1 to your current location
