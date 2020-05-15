@@ -79,3 +79,17 @@ _Every player has access to the following commands that'll be listed below relat
 **//cut** - Cut a selection you've made to your clipboard
 
 **//paste** - Paste the clipboards content
+
+## Special Selection Commands
+
+**//hpos1** - Set position 1 to a block you're looking at
+
+**//hpos2** - Set position 2 to a block you're looking at
+
+**//contract {amount} {reverse amount} {direction}** - Edit a selection made without having to remove or add blocks based on the player's facing or map direction
+
+**//shift {amount} {direction}** - Shift a selection made a certain amount of blocks in a certain direction
+
+**//outset {amount}** - Increase a region made in all directions by a certain amount of blocks
+
+**//inset {amount}** - Decrease a redion made in all directions by a certain amount of blocks
