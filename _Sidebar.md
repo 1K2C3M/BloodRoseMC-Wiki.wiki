@@ -3,5 +3,6 @@
 **[General Plot Commands](https://github.com/1K2C3M/TryphaPlex-Wiki/wiki/Creative-Plots#general-plot-commands)**
 * [Basic Plot Commands](https://github.com/1K2C3M/TryphaPlex-Wiki/wiki/Creative-Plots#basic-plot-commands)
 * [Plot Flag Commands](https://github.com/1K2C3M/TryphaPlex-Wiki/wiki/Creative-Plots#plot-flag-commands)
+* [Set Plot Commands](https://github.com/1K2C3M/TryphaPlex-Wiki/wiki/Creative-Plots#basic-plot-commands)
 
 **[World Edit Commands](https://github.com/1K2C3M/TryphaPlex-Wiki/wiki/Creative-Plots#world-edit-commands)**
