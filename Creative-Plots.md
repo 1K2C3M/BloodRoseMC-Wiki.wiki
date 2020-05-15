@@ -46,5 +46,7 @@ _Every player has access to the following commands that'll be listed below relat
 ## Other Plot Commands
 **/plot alias {set|remove} {name}** - Either remove or set the plot name
 
+**/plot confirm** - Confirm a pending plots action
+
 # World Edit Commands
 _Every player has access to the following commands that'll be listed below related to World Edit. Not only that, but a description of what each command does will be provided._
