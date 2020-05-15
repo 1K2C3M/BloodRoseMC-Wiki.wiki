@@ -13,7 +13,9 @@ _Every player has access to the following commands that'll be listed below relat
 
 ## Plot Flag Commands
 **/plot flag list** - List all of the flags set on your plot
+
 **/plot flag info {flag}** - Give information on what a certain flag does
+
 **/plot flag remove {flag} {values}** - Remove a certain flag on your plot
 
 
