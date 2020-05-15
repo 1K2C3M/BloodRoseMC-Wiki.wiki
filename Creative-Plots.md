@@ -64,9 +64,13 @@ _Every player has access to the following commands that'll be listed below relat
 ## Basic World Edit Commands
 **//wand** - Obtain a wooden axe used to set position 1 ( left click ) and position 2 ( right click )
 
-**//pos 1** - Set position 1 to your current location
+**//pos1** - Set position 1 to your current location
 
-**//pos 2** - Set position 2 to your current location
+**//pos2** - Set position 2 to your current location
+
+**//hpos1** - Set position 1 to a block you're looking at
+
+**//hpos2** - Set position 2 to a block you're looking at
 
 **//undo** - Undo your previous World Edit action
 
