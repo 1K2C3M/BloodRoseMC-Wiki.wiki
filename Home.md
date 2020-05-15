@@ -7,4 +7,4 @@ The hub on TryphaPlex is simple and straight to the point being the location you
 ## Creative Plots
 Here at TryphaPlex, we offer a unique Creative Plots experience with unlimited World Edit access and tons of features to make your building experience a more enjoyable one. To learn more about this, [click here](https://github.com/1K2C3M/TryphaPlex-Wiki/wiki/Creative-Plots).
 ## Towny
-Here at TryphaPlex, we offer a unique Towny experience with tons of items that you can obtain to spice up the experience. However, there are many other features that make Towny even better which can be found here.
+Here at TryphaPlex, we offer a unique Towny experience with tons of items that you can obtain to spice up the experience. However, there are many other features that make Towny even better which can be found [here](https://github.com/1K2C3M/TryphaPlex-Wiki/wiki/Towny).
