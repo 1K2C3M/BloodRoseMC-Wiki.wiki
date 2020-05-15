@@ -75,3 +75,9 @@ _Every player has access to the following commands that'll be listed below relat
 **//undo** - Undo your previous World Edit action
 
 **//redo** - Redo a World Edit action that you undid
+
+**//copy** - Copy a selection you've made to your clipboard
+
+**//cut** - Cut a selection you've made to your clipboard
+
+**//paste** - Paste the clipboards content
