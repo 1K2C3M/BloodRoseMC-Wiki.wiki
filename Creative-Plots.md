@@ -27,6 +27,7 @@ _Every player has access to the following commands that'll be listed below relat
 
 ## Other Plot Commands
 **/plot alias {set|remove} {name}** - Either remove or set the plot name
+
 **/plot set home** - Set the location of which /plot home is at your current location on your plot
 
 ****
