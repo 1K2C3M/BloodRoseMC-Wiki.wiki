@@ -9,6 +9,6 @@
 **[World Edit Commands](https://github.com/1K2C3M/TryphaPlex-Wiki/wiki/Creative-Plots#world-edit-commands)**
 * [Basic World Edit Commands](https://github.com/1K2C3M/TryphaPlex-Wiki/wiki/Creative-Plots#basic-world-edit-commands)
 * [Special Selection Commands](https://github.com/1K2C3M/TryphaPlex-Wiki/wiki/Creative-Plots#special-selection-commands)
-* Region Commands
+* [Region Commands](https://github.com/1K2C3M/TryphaPlex-Wiki/wiki/Creative-Plots#region-commands)
 
 # [Towny](https://github.com/1K2C3M/TryphaPlex-Wiki/wiki/Towny)
