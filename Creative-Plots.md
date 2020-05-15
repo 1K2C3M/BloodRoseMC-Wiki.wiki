@@ -1,15 +1,22 @@
 # General Plot Commands
 _Every player has access to the following commands that'll be listed below related to Plots. Not only that, but a description of what each command does will be provided._
 
-## Claiming Commands
+## Basic Plot Commands
 **/plot claim** - Claim the plot that you're currently on
 
 **/plot auto** - Claim an available plot automatically
 
-## Teleport Commands Related to Plots
 **/plot home** - Teleport to the home set at your plot
 
 **/plot visit {username}** - Teleport to the home of other peoples plot
+
+**/plot add {username}** - Allow a certain player to interact with your plot ( World Edit not included )
+
+**/plot trust {username}** - Allow a certain player to interact with your plot ( World Edit INCLUDED )
+
+**/plot deny {username}** - Deny a player from entering your plot at all
+
+**/plot remove {username}** - Remove a player from the three categories such as added, trusted, or denied
 
 ## Plot Flag Commands
 **/plot flag list** - List all of the flags set on your plot
@@ -29,6 +36,8 @@ _Every player has access to the following commands that'll be listed below relat
 **/plot set home** - Set the location of which /plot home is at your current location on your plot
 
 **/plot set biome {biome name}** - Set the biome of your plot
+
+**/plot set gamemode {gamemode}** - Set the default gamemode that'll force players into upon entering your plot
 
 ## Other Plot Commands
 **/plot alias {set|remove} {name}** - Either remove or set the plot name
