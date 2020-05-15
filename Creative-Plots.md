@@ -26,6 +26,10 @@ _Every player has access to the following commands that'll be listed below relat
 
 **/plot unlink** - Unlink plots that you have merged 
 
+**/plot info** - Show information about your plot
+
+**/plot near** - Show a list of all players on your plot
+
 ## Plot Flag Commands
 **/plot flag list** - List all of the flags set on your plot
 
