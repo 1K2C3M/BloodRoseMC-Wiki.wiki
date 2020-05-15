@@ -10,9 +10,9 @@ _Every player has access to the following commands that'll be listed below relat
 
 **/plot visit {username}** - Teleport to the home of other peoples plot
 
-**/plot add {username}** - Allow a certain player to interact with your plot ( World Edit not included )
+**/plot add {username}** - Allow a certain player to interact with your plot ( Player CAN'T use World Edit on the plot )
 
-**/plot trust {username}** - Allow a certain player to interact with your plot ( World Edit INCLUDED )
+**/plot trust {username}** - Allow a certain player to interact with your plot ( Player CAN use World Edit on the plot )
 
 **/plot deny {username}** - Deny a player from entering your plot at all
 
