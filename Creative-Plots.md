@@ -3,4 +3,5 @@ _Every player has access to the following commands that'll be listed below. Not 
 
 ### Claiming Commands
 **/plot claim**
+
 Claim the plot that you're currently on
