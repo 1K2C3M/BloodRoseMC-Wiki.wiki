@@ -74,6 +74,8 @@ _Every player has access to the following commands that'll be listed below relat
 
 **//hpos2** - Set position 2 to a block you're looking at
 
+**//contract {amount} {reverse amount} {direction}** - Edit a selection made without having to remove or add blocks based on the player's facing or map direction
+
 **//undo** - Undo your previous World Edit action
 
 **//redo** - Redo a World Edit action that you undid
