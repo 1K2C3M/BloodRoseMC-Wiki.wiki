@@ -15,6 +15,6 @@
 * [Event Commands](https://github.com/1K2C3M/TryphaPlex-Wiki/wiki/Creative-Plots#event-commands)
 
 **[Building-Related](https://github.com/1K2C3M/TryphaPlex-Wiki/wiki/Creative-Plots#building-related)**
-* 
+* [Night Vision](https://github.com/1K2C3M/TryphaPlex-Wiki/wiki/Creative-Plots#night-vision)
 
 # [Towny](https://github.com/1K2C3M/TryphaPlex-Wiki/wiki/Towny)
