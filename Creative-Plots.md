@@ -147,4 +147,7 @@ _TryphaPlex provides players with a unique system known as Events! Players are a
 _Every player has access to the following commands that'll be listed below related to aiding in building on Creative Plots._
 
 ## Night Vision
-**/nv** - Have infinite Night Vision with no particle effects present
+**/nv** - Toggle on and off infinite Night Vision
+
+## NoClip
+**/nc** - Toggle on and off NoClip. NoClip is when you go into spectator mode automatically when coming into contact with a block and then upon not being in contact with a block you'll be put automatically back into creative mode.
