@@ -14,4 +14,7 @@
 **[Events](https://github.com/1K2C3M/TryphaPlex-Wiki/wiki/Creative-Plots#events)**
 * [Event Commands](https://github.com/1K2C3M/TryphaPlex-Wiki/wiki/Creative-Plots#event-commands)
 
+**[Building-Related](https://github.com/1K2C3M/TryphaPlex-Wiki/wiki/Creative-Plots#building-related)**
+* 
+
 # [Towny](https://github.com/1K2C3M/TryphaPlex-Wiki/wiki/Towny)
