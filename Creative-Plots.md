@@ -60,6 +60,8 @@ _Every player has access to the following commands that'll be listed below relat
 
 **/plot list {mine,shared}** - Show a list of plots related to them being your plots or those plots who have you trusted or added
 
+
+
 # World Edit
 _Every player has access to the following commands that'll be listed below related to World Edit. Not only that, but a description of what each command does will be provided. Voting isn't required to use World Edit on the server!_
 
@@ -108,6 +110,8 @@ _Every player has access to the following commands that'll be listed below relat
 
 ## Region Commands
 
+
+
 # Events
 _TryphaPlex provides players with a unique system known as Events! Players are allowed to set event warps at their plot for other players to teleport to. So no more having to say in chat to TP to you for a specific thing!_
 
@@ -136,6 +140,8 @@ _TryphaPlex provides players with a unique system known as Events! Players are a
 **/event reset {event name}** - Change the location at which players are teleported to when going to your event
 
 **/event rename {event name} {new event name}** - Change the name of your event
+
+
 
 # Building-Related
 _Every player has access to the following commands that'll be listed below related to aiding in building on Creative Plots._
