@@ -136,3 +136,9 @@ _TryphaPlex provides players with a unique system known as Events! Players are a
 **/event reset {event name}** - Change the location at which players are teleported to when going to your event
 
 **/event rename {event name} {new event name}** - Change the name of your event
+
+# Building-Related Commands
+_Every player has access to the following commands that'll be listed below related to aiding in building on Creative Plots._
+
+## Night Vision
+**/nv** - Have infinite Night Vision with no particle effects present
