@@ -62,6 +62,8 @@ _Every player has access to the following commands that'll be listed below relat
 
 
 
+***
+
 # World Edit
 _Every player has access to the following commands that'll be listed below related to World Edit. Not only that, but a description of what each command does will be provided. Voting isn't required to use World Edit on the server!_
 
