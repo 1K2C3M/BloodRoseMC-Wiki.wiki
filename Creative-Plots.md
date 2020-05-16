@@ -1,4 +1,4 @@
-# Plot Related Commands
+# Plots
 _Every player has access to the following commands that'll be listed below related to Plots. Not only that, but a description of what each command does will be provided._
 
 ## Basic Plot Commands
@@ -60,7 +60,7 @@ _Every player has access to the following commands that'll be listed below relat
 
 **/plot list {mine,shared}** - Show a list of plots related to them being your plots or those plots who have you trusted or added
 
-# World Edit Commands
+# World Edit
 _Every player has access to the following commands that'll be listed below related to World Edit. Not only that, but a description of what each command does will be provided. Voting isn't required to use World Edit on the server!_
 
 ## Basic World Edit Commands
@@ -137,7 +137,7 @@ _TryphaPlex provides players with a unique system known as Events! Players are a
 
 **/event rename {event name} {new event name}** - Change the name of your event
 
-# Building-Related Commands
+# Building-Related
 _Every player has access to the following commands that'll be listed below related to aiding in building on Creative Plots._
 
 ## Night Vision
