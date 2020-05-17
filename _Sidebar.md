@@ -16,5 +16,6 @@
 
 **[Building-Related](https://github.com/1K2C3M/TryphaPlex-Wiki/wiki/Creative-Plots#building-related)**
 * [Night Vision](https://github.com/1K2C3M/TryphaPlex-Wiki/wiki/Creative-Plots#night-vision)
+* [NoClip](https://github.com/1K2C3M/TryphaPlex-Wiki/wiki/Creative-Plots#noclip)
 
 # [Towny](https://github.com/1K2C3M/TryphaPlex-Wiki/wiki/Towny)
