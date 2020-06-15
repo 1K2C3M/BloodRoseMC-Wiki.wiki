@@ -25,3 +25,7 @@ Emerald Scythe - 9 hearts
 Diamond Scythe - Gives target slowness 1 for 30 seconds.
 
 Emerald Scythe - Gives target slowness 1 for 30 seconds and poison 1 for 10 seconds.
+
+## Wither Sword
+
+![](https://imgur.com/cR5GWAe)
