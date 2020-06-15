@@ -2,4 +2,6 @@ _The following items are available on the towny server with this page detailing 
 
 ## Weapons
 
-### Wither Sword
+### Sythes
+
+e
