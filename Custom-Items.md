@@ -16,9 +16,9 @@ Emerald Scythe - 6000
 
 `Base Damage`
 
-Diamond Scythe - 
+Diamond Scythe - 6 hearts
 
-Emerald Scythe -
+Emerald Scythe - 9 hearts
 
 `Special Stats`
 
