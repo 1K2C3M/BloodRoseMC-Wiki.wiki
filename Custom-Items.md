@@ -8,8 +8,8 @@ Sythes are crafted by putting a specific sword in the middle of a crafting grid 
 
 **STATS:**
 
-~ Durability ~
+`~ Durability ~`
 
-`Diamond Sythe - 3000
+Diamond Sythe - 3000
 
-Emerald Sythe - 6000`
+Emerald Sythe - 6000
