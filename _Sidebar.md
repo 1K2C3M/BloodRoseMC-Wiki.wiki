@@ -20,4 +20,4 @@
 
 # [Towny](https://github.com/1K2C3M/TryphaPlex-Wiki/wiki/Towny)
 
-**[Custom Items](https://github.com/1K2C3M/TryphaPlex-Wiki/wiki/Custom-Items)
+**[Custom Items](https://github.com/1K2C3M/TryphaPlex-Wiki/wiki/Custom-Items)**
