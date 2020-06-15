@@ -28,4 +28,4 @@ Emerald Scythe - Gives target slowness 1 for 30 seconds and poison 1 for 10 seco
 
 ## Wither Sword
 
-![](https://imgur.com/cR5GWAe)
+![e](https://imgur.com/cR5GWAe)
