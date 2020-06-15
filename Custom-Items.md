@@ -4,7 +4,7 @@ _The following items are available on the towny server with this page detailing 
 
 ## Sythes
 
-Sythes are crafted by putting a specific sword in the middle of a crafting grid and then placing ores that are the same material as the sword around it as if you were crafting an axe. _It's important to note that only diamond and emerald sythes are currently craftable._
+Sythes are crafted by putting a specific sword in the middle of a crafting grid and then placing ores that are the same material as the sword around it as if you were crafting an axe. Sythes act as an axe but with more damage and special stats added onto it. _It's important to note that only diamond and emerald sythes are currently craftable._
 
 **STATS**
 
