@@ -13,3 +13,15 @@ Sythes are crafted by putting a specific sword in the middle of a crafting grid 
 Diamond Sythe - 3000
 
 Emerald Sythe - 6000
+
+`Base Damage`
+
+Diamond Scythe - 
+
+Emerald Scythe -
+
+`Special Stats`
+
+Diamond Scythe - Gives target slowness 1 for 30 seconds.
+
+Emerald Scythe - Gives target slowness 1 for 30 seconds and poison 1 for 10 seconds.
