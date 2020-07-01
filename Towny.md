@@ -2,9 +2,9 @@
 
 _The following items are available only on the towny server with this page detailing how to obtain said items and what they do._
 
-# Weapons
+## Weapons
 
-## Sythes
+### Sythes
 
 Sythes are crafted by putting a specific sword in the middle of a crafting grid and then placing ores that are the same material as the sword around it as if you were crafting an axe. Sythes act as an axe but with more damage and special stats added onto it. _It's important to note that only diamond and emerald sythes are currently craftable._
 
@@ -28,7 +28,7 @@ Diamond Scythe - Gives target slowness 1 for 30 seconds.
 
 Emerald Scythe - Gives target slowness 1 for 30 seconds and poison 1 for 10 seconds.
 
-## Wither Sword
+### Wither Sword
 
 **CRAFTING RECIPE**
 
