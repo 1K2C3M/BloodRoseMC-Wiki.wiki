@@ -54,6 +54,6 @@ Gives target:
 
 **Wither 2** - 10 seconds
 
-**Confusion 3** - 15 seconds. 
+**Confusion 3** - 15 seconds
 
-__If you fall below 4 hearts and hit a target you'll gain speed 2 for 60 seconds. However, if you hit a mob or a player with the sword when above 4 hearts the speed effect will be taken away.__
+_If you fall below 4 hearts and hit a target you'll gain speed 2 for 60 seconds. However, if you hit a mob or a player with the sword when above 4 hearts the speed effect will be taken away._
