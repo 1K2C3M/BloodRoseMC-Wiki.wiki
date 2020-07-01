@@ -22,7 +22,7 @@ Diamond Sythe - 3000
 
 Emerald Scythe - 6000
 
-`Special Stats`
+`Target Effects`
 
 Diamond Scythe - Gives target slowness 1 for 30 seconds.
 
