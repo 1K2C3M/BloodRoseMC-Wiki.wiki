@@ -57,3 +57,11 @@ Emerald Scythe - Gives target slowness 1 for 30 seconds and poison 1 for 10 seco
 `Special Stats`
 
 If you fall below 4 hearts and hit a target you'll gain speed 2 for 60 seconds. However, if you hit a mob or a player with the sword when above 4 hearts the speed effect will be taken away.
+
+***
+
+### End Sword
+
+**CRAFTING RECIPE**
+
+![endsword2](https://user-images.githubusercontent.com/62569063/86302770-bf4bcc80-bbd7-11ea-9667-93cb702ff7b1.png)
