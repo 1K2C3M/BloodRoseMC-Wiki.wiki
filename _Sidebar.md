@@ -17,7 +17,3 @@
 **[Building-Related](https://github.com/1K2C3M/BloodRoseMC-Wiki/wiki/Creative-Plots#building-related)**
 * [Night Vision](https://github.com/1K2C3M/BloodRoseMC-Wiki/wiki/Creative-Plots#night-vision)
 * [NoClip](https://github.com/1K2C3M/BloodRoseMC-Wiki/wiki/Creative-Plots#noclip)
-
-# [Towny](https://github.com/1K2C3M/BloodRoseMC-Wiki/wiki/Towny)
-
-**[Custom Items](https://github.com/1K2C3M/BloodRoseMC-Wiki/wiki/Towny#custom-items)**
